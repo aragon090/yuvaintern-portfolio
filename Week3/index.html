@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayush Kumar Prajapati | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <nav>
+      <strong>AKP.</strong>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button type="button" id="theme-toggle">Dark mode</button>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Ayush Kumar Prajapati</h1>
+        <p>Biotechnology Student | Aspiring Developer</p>
+        <a class="cta" href="#contact">Get in touch</a>
+      </div>
+      <img src="assets/dna.svg" alt="DNA double helix" width="150">
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a biotechnology student interested in programming,
+        bioinformatics and web development. I have basic knowledge
+        of Python and am currently learning HTML, CSS and JavaScript.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul>
+        <li>Python Programming Basics</li>
+        <li>HTML and CSS Fundamentals</li>
+        <li>Biotechnology</li>
+        <li>Bioinformatics</li>
+        <li>Problem Solving</li>
+        <li>Communication and Teamwork</li>
+      </ul>
+    </section>
+
+    </div>
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+      <article>
+        <img src="assets/panels-top-left.svg" alt="" width="26">
+        <small>Current</small>
+        <h3>Personal Portfolio Website</h3>
+        <p>A personal website developed using HTML and CSS to showcase my skills.</p>
+      </article>
+      <article>
+        <img src="assets/calculator.svg" alt="" width="26">
+        <small>Planned</small>
+        <h3>Python Calculator</h3>
+        <p>A calculator for performing basic mathematical operations.</p>
+      </article>
+      <article>
+        <img src="assets/graduation-cap.svg" alt="" width="26">
+        <small>Planned</small>
+        <h3>Student Grade Manager</h3>
+        <p>A Python application for managing student grades.</p>
+      </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message"
+                  rows="5" cols="30" required></textarea>
+        <button type="submit">Send Message</button>
+        <small>Demo form · Nothing is sent.</small>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ayush Kumar Prajapati. All rights reserved.</p>
+  </footer>
+
+  <button type="button" id="back-to-top" hidden>&uarr; Top</button>
+  <script src="script.js"></script>
+</body>
+</html>
